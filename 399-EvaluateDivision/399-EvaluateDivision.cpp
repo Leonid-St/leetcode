@@ -11,9 +11,6 @@ public:
         // обозначаем деление как взвешенный переход от вершины к вершине 
         
         // значит запрос в queries a/b это a= srd b = dst и поход от a до b перемножаем все веса
-        // сперва строим матрицу смежности в весом
-        // лист листов тюплов
-        //
         unordered_map<string, unordered_map<string, double>> m_w{};
 
         for (int i = 0; i < equations.size(); i++){
