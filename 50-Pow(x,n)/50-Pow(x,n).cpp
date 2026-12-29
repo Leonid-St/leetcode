@@ -1,4 +1,4 @@
-// Last updated: 29.12.2026, 16:40:14
+// Last updated: 29.12.2026, 16:42:14
 1class Solution {
 2public:
 3    double myPow(double x, int n) {
@@ -18,14 +18,14 @@
 17
 18        double result = 1.0;
 19        while ( n64 > 0 ) {
-20            if ( n64 % 2 == 1 ) {
+20            if ( n64 & 1 ) {
 21                result = result * x;
 22                x = x * x;
 23                n64 = n64 - 1;
-24                n64 = n64 / 2;
+24                n64 = n64 >> 1;
 25            } else {
 26                x = x * x;
-27                n64 = n64 / 2;
+27                n64 = n64 >> 1;
 28            }
 29        }
 30        if ( n < 0 ) {
